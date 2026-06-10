@@ -1,46 +1,224 @@
-12.01.2026 09:15 - Ala: Hej, co słychać?
-12.01.2026 09:16 - Jan: Siema, spoko, a u Ciebie?
-12.01.2026 09:17 - Ala: Też dobrze. Mam sprawę – potrzebuję żebyś zgodził się na przesunięcie terminu.
-12.01.2026 09:18 - Jan: Hmm, powiedz więcej.
-12.01.2026 09:20 - Ala: Chodzi o projekt X. Klient prosi o tydzień więcej. 
-12.01.2026 09:22 - Jan: Muszę to przemyśleć, daj mi chwilę.
-12.01.2026 09:25 - Ala: No ale muszę mu dziś odpowiedzieć. Bardzo mi zależy.
-12.01.2026 09:30 - Jan: Przykro mi, ale nie mogę się zgodzić. Mam umowę.
-12.01.2026 09:32 - Ala: No weź, przecież zawsze się dogadywaliśmy. Tym razem też dasz radę.
-12.01.2026 09:35 - Jan: Ala, daj spokój. Nie mogę, mam związane ręce.
-12.01.2026 09:40 - Ala: To ja już nie wiem, co mam mu powiedzieć. Postaw mnie w trudnej sytuacji.
-12.01.2026 09:42 - Jan: Przepraszam, ale decyzja należy do Ciebie. Ja nie mogę.
-12.01.2026 09:45 - Ala: No dobra, poradzę sobie. Dzięki za rozmowę.
-12.01.2026 09:46 - Jan: Trzymaj się, jak coś to pisz.
+12.01.2026 09:15 - Ala: Hej, co słychać? 👋
+12.01.2026 09:15 - Ala: Dawno nie pisałem, sorry...
+12.01.2026 09:18 - Jan: Siema 👋 spoko, a u Ciebie ? Marta nie zagryza w domu ?
+12.01.2026 09:19 - Ala: 😂😂 nie tym razem. Wróciła wczoraj z Berlina, śpi jeszcze.
+12.01.2026 09:19 - Ala: ALE... mam sprawę 😬
+12.01.2026 09:20 - Ala: Potrzebuję żebyś zgodził się na przesunięcie terminu w projekcie X. Klient prosi o tydzień dłużej.
+12.01.2026 09:22 - Jan: Hmm nie wiem nie wiem ... powiedz więcej o co dokładniej chodzi ?
+12.01.2026 09:23 - Ala: No mówię - termin był na piątek, on chce jeszcze tydzień. Podobno podwykonawca mu nawalił.
+12.01.2026 09:23 - Ala: Ja bym się zgodził ale potrzebuję twojej akceptacji 🙏
+12.01.2026 09:25 - Jan: Muszę to przemyśleć ... daj mi chwilę
+12.01.2026 09:28 - Ala: Ok, ale on czeka na odpowiedź. Mówił że max do 12:00.
+12.01.2026 09:30 - Ala: Wiesz że ja rzadko o coś proszę 🤷‍♂️
+12.01.2026 09:32 - Jan: Wiem wiem. Ale sorry - nie mogę się zgodzić. Mam umowę z inwestorem i tam są sztywne terminy.
+12.01.2026 09:33 - Ala: No weź ...
+12.01.2026 09:33 - Ala: Przecież zawsze się dogadywaliśmy 🤝
+12.01.2026 09:34 - Ala: Tym razem też dasz radę, stary.
+12.01.2026 09:36 - Jan: Ala, daj spokój . Nie mogę, naprawdę mam związane ręce.
+12.01.2026 09:38 - Ala: To ja już nie wiem co mam mu powiedzieć. Stawiasz mnie w trudnej sytuacji.
+12.01.2026 09:38 - Ala: Rozumiem że nie ? 😤
+12.01.2026 09:40 - Jan: Sorry ... decyzja należy do Ciebie, ja swojego stanowiska nie zmienię
+12.01.2026 09:42 - Ala: No dobra. Twój wybór. Powiem mu że się nie da.
+12.01.2026 09:43 - Ala: Dzięki za odpowiedź w każdym razie 🤷‍♂️
+12.01.2026 09:45 - Jan: Trzymaj się, jak coś to pisz ✌️
+12.01.2026 09:46 - Ala: Jasne. Lecę ogarniać bałagan...
 Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
-14.01.2026 14:00 - Ala: Hej, ogarnąłem temat. Dasz radę podpisać dokument?
-14.01.2026 14:05 - Jan: Jasne, podeślij.
-14.01.2026 14:10 - Ala: Wysłałem mailem. Sprawdź.
-14.01.2026 14:12 - Jan: Ok, patrzę.
-14.01.2026 14:20 - Ala: I jak? Chciałbym dziś zamknąć.
-14.01.2026 14:22 - Jan: Jest ok, mogę podpisać.
-14.01.2026 14:25 - Ala: Super, dzięki!
-14.01.2026 14:26 - Jan: Nie ma sprawy.
-16.01.2026 18:30 - Ala: Stary, jutro masz czas? Chciałem wpaść na piwo po robocie.
-16.01.2026 18:32 - Jan: W piątek? Spoko, ale mogę dopiero po 19 bo muszę odebrać dziecko z treningu.
-16.01.2026 18:33 - Ala: Dobra, 19:30 w Starej Zajezdni?
-16.01.2026 18:35 - Jan: Pasuje. Tylko nie mogę długo siedzieć – rano muszę zawieźć młodą na zawody.
-16.01.2026 18:36 - Ala: O jejku, Zuzia startuje? Która godzina?
-16.01.2026 18:38 - Jan: 8 rano w hali na Bema. Basen skończyła o 18, ale treningi dalej są.
-16.01.2026 18:40 - Ala:_Marta też kiedyś pływała, wiem jak to wygląda. Dasz radę, pośpimy w weekend.
-16.01.2026 18:42 - Jan: No właśnie. A jak tam u Ciebie? Marta dalej w delegacjach?
-16.01.2026 18:45 - Ala: Właśnie wróciła z Berlina. Mówi że następnym razem chce polecieć do Azji, ale to nie prędko.
-16.01.2026 18:47 - Jan: Azja? Brzmi ciekawie. Jakby coś konkretnego było, to powiedz – mam znajomego w logistyce, może pomóc.
-16.01.2026 18:50 - Ala: Dzięki, zapamiętam. Bierzemy coś jutro?
-16.01.2026 18:52 - Jan: Ja wezmę swoje, ale piwo postawisz!
-16.01.2026 18:53 - Ala: Sprawiedliwe. To jutro!
-17.01.2026 07:45 - Jan: Gdzieś ty był wczoraj? Czekałem do 20.
-17.01.2026 07:48 - Ala: No weź, urwał mi się kabel. Miałem awarię w biurze, serwer padł i musiałem ogarniać do 22.
-17.01.2026 07:50 - Jan: O kurczę, ogarnąłeś?
-17.01.2026 07:52 - Ala: Tak, backup wrócił o 22:30. Ale miałem doła, że Cię wystawiłem. Przepraszam.
-17.01.2026 07:55 - Jan: Spoko, rozumiem. To może dzisiaj?
-17.01.2026 07:56 - Ala: Dzisiaj trzeba ogarnąć faktury roczne – księgowa goni. W przyszłym tygodniu?
-17.01.2026 07:58 - Jan: Ok, daj znać. Dasz radę z fakturami?
-17.01.2026 08:00 - Ala: No muszę. W zeszłym roku mi pomogłaś, ale tym razem chcę sam ogarnąć.
-17.01.2026 08:02 - Jan: Trzymam kciuki. Jakbyś potrzebował pomocy, wal śmiało.
-17.01.2026 08:05 - Ala: Dzięki stary, doceniam.
+14.01.2026 14:02 - Ala: Stary ! Ogarnąłem tamten temat z X-em 👍
+14.01.2026 14:02 - Ala: Powiedziałem że się nie da i jakoś to przełknął.
+14.01.2026 14:02 - Ala: ALE... teraz potrzebuję czegoś innego - dasz radę podpisać jeden dokument ? Nic wielkiego
+14.01.2026 14:05 - Jan: Jasne podeślij na maila 📧
+14.01.2026 14:08 - Ala: Wysłałem. Sprawdź czy doszło.
+14.01.2026 14:09 - Ala: Temat: "Umowa serwisowa - podpis"
+14.01.2026 14:12 - Jan: Ok ... patrzę
+14.01.2026 14:16 - Jan: A to nie miało być na 12 miesięcy ? Bo tu widzę 24 ...
+14.01.2026 14:17 - Ala: ???
+14.01.2026 14:17 - Ala: Serio ? Przecież gadaliśmy o 24 🤔
+14.01.2026 14:18 - Jan: Hmm to możliwe że coś pomyliłem ... od rana na kawie i mało spałem przez Zuzię 🤦‍♂️
+14.01.2026 14:19 - Ala: 😂😂 stary, ogarnij się. Zuzia znowu nie spała ?
+14.01.2026 14:20 - Jan: Nie no spała ale wstała o 5:30 bo jej się przypomniało że ma dziś jakiś sprawdzian ...
+14.01.2026 14:21 - Ala: Hahaha klasyka. Dobra, czyli 24 miesiące jest git ? Bo chciałbym dziś zamknąć temat.
+14.01.2026 14:22 - Jan: Jest ok, mogę podpisać ✅
+14.01.2026 14:23 - Ala: Super, dzięki wielkie ! 🎉
+14.01.2026 14:25 - Jan: Nie ma sprawy ✌️
+14.01.2026 22:10 - Ala: Sorki że tak późno, ale zapomniałem się zapytać - potrzebujesz kopii podpisanego dokumentu na swój mail ?
+14.01.2026 22:45 - Jan: Nie trzeba, mam w systemie. Dzięki !
+16.01.2026 18:30 - Ala: Masz ochotę na piwo jutro po robocie ? 🍺
+16.01.2026 18:30 - Ala: W sumie to dawno nie siedzieliśmy...
+16.01.2026 18:33 - Jan: W piątek ? Spoko, ale mogę dopiero po 19 bo Zuzię muszę odebrać z basenu 🏊‍♂️
+16.01.2026 18:33 - Ala: O kurczę, dalej pływa ? Myślałem że już odpuściła...
+16.01.2026 18:34 - Jan: Nie nie, właśnie się rozkręca. Trener mówi że ma talent. W sobotę zawody o 8 rano ...
+16.01.2026 18:35 - Ala: 😮 8 rano w sobotę ? Współczuję...
+16.01.2026 18:35 - Ala: Czyli długo nie możesz siedzieć ?
+16.01.2026 18:36 - Jan: No nie za długo, muszę wcześniej wstać. Ale parę piw dam radę 👍
+16.01.2026 18:36 - Ala: Dobra, 19:30 w Starej Zajezdni ?
+16.01.2026 18:37 - Jan: Pasuje 👌
+16.01.2026 18:37 - Jan: Tylko bez szaleństw, ostatnio to ledwo do domu trafiłem 😅
+16.01.2026 18:38 - Ala: 😂 pamiętam. Marta się wściekła ?
+16.01.2026 18:40 - Jan: No trochę ... ale już przeszło. A jak tam u Ciebie, Marta dalej lata ?
+16.01.2026 18:42 - Ala: Właśnie wróciła z Berlina. Mówiła że następnym razem chce do Azji polecieć służbowo.
+16.01.2026 18:42 - Ala: Ale to podobno nieprędko, dopiero za 2-3 miesiące.
+16.01.2026 18:44 - Jan: Azja ? 😮 niezły przeskok z Berlina. Jakby coś konkretnego to daj znać - mam znajomego w logistyce który organizuje transporty
+16.01.2026 18:45 - Ala: O, serio ? Dzięki, zapamiętam ! Może się przyda.
+16.01.2026 18:46 - Ala: To co, bierzemy coś jutro ? Ja stawiam pierwszą kolejkę 🍻
+16.01.2026 18:47 - Jan: No dobra ... ale piwo postawisz Ty ! Ja przywiozę ten nowy suchar o informatykach 😂
+16.01.2026 18:48 - Ala: O nie ... znowu suchary 😅 Ale dobra, sprawiedliwe. To jutro 19:30 !
+17.01.2026 07:48 - Jan: Ej stary ... gdzieś Ty był wczoraj ?? Czekałem do 20:00 i poszedłem
+17.01.2026 07:48 - Jan: Próbowałem dzwonić ale nie odbierałeś 📞
+17.01.2026 08:02 - Ala: O kuźwa ... 🤦‍♂️
+17.01.2026 08:02 - Ala: Stary, przepraszam. Nie uwierzysz co się stało.
+17.01.2026 08:03 - Ala: Dokładnie o 18:50 zadzwonił support że serwer padł. MUSIAŁEM lecieć do biura.
+17.01.2026 08:03 - Ala: Siedziałem do 22:30 zanim backup się odtworzył.
+17.01.2026 08:04 - Ala: Telefon mi padł w międzyczasie, nie miałem jak dać znać 😫
+17.01.2026 08:06 - Jan: No ładnie ... ale dobra, rozumiem. Awarie się zdarzają.
+17.01.2026 08:06 - Jan: Ogarnąłeś przynajmniej ?
+17.01.2026 08:08 - Ala: Tak, backup wrócił o 22:30. Uff. Ale miałem potwornego doła że Cię wystawiłem.
+17.01.2026 08:08 - Ala: Naprawdę przepraszam. Następnym razem napiszę nawet jakby co.
+17.01.2026 08:10 - Jan: Spoko, nie ma sprawy. Rozumiem - Ty masz firmę, różne rzeczy się dzieją.
+17.01.2026 08:10 - Jan: A co tam, to może dzisiaj ? W sobotę ? 🍺
+17.01.2026 08:12 - Ala: Dzisiaj nie dam rady niestety 😩
+17.01.2026 08:12 - Ala: Dzisiaj muszę ogarnąć faktury roczne, księgowa goni od tygodnia.
+17.01.2026 08:13 - Ala: W zeszłym roku mi pomogłeś z tymi szablonami i uratowałeś mi tyłek, ale tym razem chcę sam.
+17.01.2026 08:14 - Jan: Haha, pamiętam te szablony. Pół nocy nad tym siedziałem 😅
+17.01.2026 08:14 - Jan: Ok, dawaj znać jak ogarniesz. Dasz radę z tymi fakturami ?
+17.01.2026 08:15 - Ala: No muszę. Rozliczenie do 20-tego, więc terminy gonią.
+17.01.2026 08:16 - Ala: A tak w ogóle to w niedzielę Zuzia miała te zawody - jak poszło ???
+17.01.2026 08:17 - Jan: Aaa no tak ! Zajęła 3 miejsce ! 🥉 Miałaś rację że da radę.
+17.01.2026 08:17 - Jan: Ale strasznie się stresowała przed startem. Marta musiała ją uspokajać 20 minut 😂
+17.01.2026 08:19 - Ala: No i widzisz ! Mówiłem ! 🎉👏 Gratulacje dla młodej !
+17.01.2026 08:19 - Ala: A Marta jak - przeżyła poranek ? 😂
+17.01.2026 08:21 - Jan: Marta jak zwykle ogarnęła temat. Zrobiła kanapki, termos z herbatą, wszystko co trzeba.
+17.01.2026 08:21 - Jan: Ja tylko kierowca byłem 😅
+17.01.2026 08:22 - Ala: Haha, klasyczny podział ról. Dobra stary, lecę ogarniać te faktury.
+17.01.2026 08:23 - Ala: W przyszłym tygodniu piwo ? Tym razem na 100% się pojawię !
+17.01.2026 08:24 - Jan: Ok, daj znać. Trzymam kciuki za faktury ✊
+17.01.2026 08:25 - Ala: Dzięki stary, doceniam. Lecę ! 👋
+17.01.2026 08:26 - Jan: 👋
+19.01.2026 13:40 - Jan: I jak tam faktury ? Ogarnięte ?
+19.01.2026 14:15 - Ala: Dopiero teraz widzę ... sorki, byłem w hurtowni po materiały.
+19.01.2026 14:15 - Ala: Faktury jeszcze nie, ale już prawie. Zostało mi 8 sztuk.
+19.01.2026 14:16 - Jan: O której się dzisiaj zwinąłeś ?
+19.01.2026 14:17 - Ala: O 18:00 bym chciał, ale zależy czy księgowa nie wymyśli czegoś nowego 🙄
+19.01.2026 14:18 - Jan: Spoko, dawaj znać jak skończysz. Może wyskoczymy w tym tygodniu.
+19.01.2026 14:19 - Ala: Jasne, odezwę się jak ogarnę 💪
+Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
+22.01.2026 12:10 - Ala: Stary ... masz chwilę ? Potrzebuję porady w sprawie jednego klienta.
+22.01.2026 12:10 - Ala: Chodzi o Kowalskiego - tego od magazynu.
+22.01.2026 12:25 - Jan: Cze, jestem na obiedzie. Kowalski ? Ten co się awanturował o fakturę ?
+22.01.2026 12:27 - Ala: Tak, ten sam. Chce teraz zmienić zakres umowy i mówi że się z Tobą dogadał.
+22.01.2026 12:27 - Ala: Ale ja nic o tym nie wiem 🤨
+22.01.2026 12:30 - Jan: Co ?? Nic z nim nie ustalałem ! Ostatnio widziałem go miesiąc temu.
+22.01.2026 12:31 - Ala: No właśnie. Myślałem że coś knuje. Dzięki za potwierdzenie.
+22.01.2026 12:31 - Jan: Powiedz mu że wiesz odemnie i niech nie kombinuje 😤
+22.01.2026 12:32 - Ala: 😂 dokładnie tak zrobię. Dzięki stary.
+22.01.2026 12:33 - Jan: Daj znać jak zareagował ✌️
+22.01.2026 15:40 - Ala: Powiedziałem mu. Speszył się i powiedział "to może było nieporozumienie" 😂
+22.01.2026 15:41 - Ala: Typowy Kowalski.
+22.01.2026 15:45 - Jan: haha, wiedziałem. Zawsze tak robi. Cwaniak.
+27.01.2026 10:15 - Ala: Ej, wiesz może czy jutro jest zebranie wspólnoty ? Bo Marta mówi że dostała awizo a ja nic nie dostałem.
+27.01.2026 10:30 - Jan: We wtorek ? Nie, nic nie słyszałem. Ale sprawdzę na tablicy ogłoszeń i dam znać.
+27.01.2026 10:32 - Ala: Dzięki. Boże jak ja nie cierpię tych zebrań 😩
+27.01.2026 10:33 - Jan: Też nie przepadam. Zawsze się znajdzie ktoś kto będzie dyskutował o kolorze kwiatków 2 godziny ...
+27.01.2026 10:34 - Ala: O matko, dokładnie. Pani Halina z parteru ? 😂
+27.01.2026 10:35 - Jan: Ta sama 😂 Do dziś nie może przeboleć że wymieniliśmy domofon.
+27.01.2026 18:22 - Jan: Sprawdziłem - zebrania nie ma w tym tygodniu. Dopiero 10 lutego.
+27.01.2026 18:25 - Ala: Uff, dzięki. To jeszcze chwilę spokoju.
+29.01.2026 23:10 - Ala: Sorry że tak późno, nie mogę spać.
+29.01.2026 23:12 - Ala: Jutro mam trudną rozmowę z jednym dostawcą i się nakręcam...
+30.01.2026 06:45 - Jan: Dopiero zobaczyłem - już spałem. Co to za dostawca ? Trzymaj się !
+30.01.2026 08:10 - Ala: Już po rozmowie. Poszło ok. Facet chciał podnieść stawki o 15% ale jakoś go przekonałem do 5%.
+30.01.2026 08:12 - Jan: Dobra robota 👍 5% to jeszcze do przełknięcia.
+30.01.2026 08:12 - Ala: No. Ale nerwy były. Nie cierpię negocjacji.
+03.02.2026 16:30 - Ala: Patrz co mi Marta przysłała 😂 [ZAŁĄCZNIK]
+03.02.2026 16:30 - Ala: Podobno w Azji takie ślimaki jedzą. Fuj.
+03.02.2026 19:45 - Jan: O matko ... wygląda jak jakieś monstrum z horroru 🐌
+03.02.2026 19:46 - Jan: Marta już się pakuje na ten wyjazd ?
+03.02.2026 19:48 - Ala: Jeszcze nie. Ale już przegląda hotele. Mówi że to dopiero w marcu.
+03.02.2026 19:49 - Jan: To jeszcze trochę. A Ty co - lecisz z nią ?
+03.02.2026 19:50 - Ala: Nie, tym razem nie. Firma nie pozwala - muszę pilnować serwerowni. Nie ma kto mnie zastąpić 😤
+03.02.2026 19:52 - Jan: Rozumiem. Może następnym razem.
+03.02.2026 19:52 - Ala: No. A tak w ogóle - jak tam Zuzia ? Basen dalej ?
+03.02.2026 19:55 - Jan: Dalej. Teraz ma 4 razy w tygodniu. Trener mówi że idzie jej coraz lepiej.
+03.02.2026 19:55 - Jan: W marcu są zawody wojewódzkie.
+03.02.2026 19:57 - Ala: Wooow ! Trzymam kciuki ✊ Dasz znać jak będzie data, może wpadnę kibicować.
+03.02.2026 19:58 - Jan: Dzięki, na pewno dam znać 👋
+07.02.2026 21:30 - Ala: Stary, pamiętasz co mówiłeś o tym znajomym z logistyki ?
+07.02.2026 21:31 - Ala: Bo Marta dostała właśnie info że wylot do Azji 15 marca. Potrzebuje przewieźć trochę sprzętu.
+07.02.2026 21:45 - Jan: Jasne, pamiętam. Podeślę Ci numer do niego na mailu. Zajmuje się transportem międzynarodowym.
+07.02.2026 21:47 - Ala: Super ! Będę wdzięczny 🙏 Marta też dziękuje !
+07.02.2026 21:50 - Jan: Wysłane. Daj znać czy się dogadałeś.
+07.02.2026 21:52 - Ala: Dostałem. Jesteś wielki. Odezwę się jutro.
+10.02.2026 09:30 - Ala: Stary, jednak zebranie wspólnoty dzisiaj ! Pani Halina wywiesiła kartkę 😩
+10.02.2026 09:32 - Jan: O nieee ... akurat dzisiaj mam Zuzię odebrać o 17.
+10.02.2026 09:33 - Ala: Zebranie o 18:00, dasz radę ?
+10.02.2026 09:34 - Jan: No dobra, przyjdę. Ale niech nikt nie zaczyna o kwiatkach bo wychodzę !
+10.02.2026 09:35 - Ala: Haha, obiecuję że będę pilnował agendy 😅
+10.02.2026 20:15 - Jan: No i 2 godziny z życia wyjęte ... I OCZYWIŚCIE były kwiatki 🌸
+10.02.2026 20:17 - Ala: Nie no, Pani Halina przeszła samą siebie. 45 minut o petuniach.
+10.02.2026 20:18 - Jan: Już myślałem że nie wytrzymam. A o śmietniku nikt nie wspomniał.
+10.02.2026 20:19 - Ala: Bo Pani Halina zapomniała - pewnie wróci za tydzień 😂
+14.02.2026 12:00 - Ala: Wesołych Walentynek ! 😂❤️🍺
+14.02.2026 12:05 - Jan: Haha, nawzajem stary 😂❤️ Chociaż u mnie to bardziej Dzień Kanapki bo Marta robi śniadanie.
+14.02.2026 12:06 - Ala: U mnie to samo. Marta tylko SMS wysłała. Też mi romantyka 😅
+14.02.2026 12:07 - Jan: No cóż ... przynajmniej spokój. Nie trzeba iść do galerii po prezent.
+14.02.2026 12:08 - Ala: Święte słowa. A tak w ogóle - jak tam z tym znajomym z logistyki ? Bo Marta próbowała dzwonić ale nie odbiera.
+14.02.2026 12:10 - Jan: A tak, mówił mi że był w delegacji. Wraca w poniedziałek. Powinien oddzwonić.
+14.02.2026 12:11 - Ala: Ok, dzięki.
+18.02.2026 10:15 - Ala: Hej, co sądzisz o tej ofercie od Nowaka na serwer ? Bo mi wysłał wycenę i nie wiem czy to ok.
+18.02.2026 10:20 - Jan: Pokaż, prześlij na maila.
+18.02.2026 10:25 - Ala: Wysłane.
+18.02.2026 10:40 - Jan: Patrzę ... Hmm, cena wydaje się ok ale dyski są za małe. Poproś o 2TB zamiast 1TB.
+18.02.2026 10:41 - Ala: Racja. Nie pomyślałem o tym. Poprawię zamówienie.
+18.02.2026 10:42 - Jan: No i jeszcze jedno - serwer bez redundancji zasilania ? W Twojej branży to proszenie się o kłopoty.
+18.02.2026 10:43 - Ala: Masz rację ... poproszę o drugi zasilacz. Dzięki za czujność ! 👍
+18.02.2026 10:44 - Jan: Nie ma sprawy. Jakbyś potrzebował pomocy przy konfiguracji to daj znać.
+24.02.2026 13:20 - Ala: Jan, słuchaj - wpadłem na pomysł. A może by tak pojechać razem na ryby w weekend ? 🎣
+24.02.2026 13:22 - Ala: Marta wyjeżdża za 2 tygodnie, więc to ostatnia szansa żebyśmy się spotkali przed jej wyjazdem.
+24.02.2026 13:25 - Jan: Na ryby ? Ostatnio byłem 3 lata temu 😅 Ale czemu nie.
+24.02.2026 13:26 - Jan: Tylko gdzie ? I muszę zapytać Marty czy nie ma planów.
+24.02.2026 13:27 - Ala: Myślałem o tym stawie za lasem. Podobno teraz biorą karpie.
+24.02.2026 13:30 - Jan: Dobra, sprawdzę z Martą i dam znać. Sobota czy niedziela ?
+24.02.2026 13:31 - Ala: Sobota lepsza. Od rana, koło 6:00 ?
+24.02.2026 13:32 - Jan: 6:00 ?! Chyba żartujesz. O 8:00 najwcześniej.
+24.02.2026 13:33 - Ala: 😂 dobra, niech będzie 8:00. Ryby nie uciekną.
+24.02.2026 19:30 - Jan: Marta mówi że spoko, mogę jechać w sobotę. Tylko po południu jedziemy do jej mamy.
+24.02.2026 19:32 - Ala: Git. To 8:00 przy stawie ? Ja biorę sprzęt.
+24.02.2026 19:33 - Jan: Ok. Kanapki robię ja ?
+24.02.2026 19:34 - Ala: Ty kanapki, ja termos. Umowa stoi 🤝
+28.02.2026 07:45 - Jan: Stary, jestem 10 minut przed czasem. Gdzieś Ty ?
+28.02.2026 07:46 - Jan: Mgła taka że nic nie widać 🌫️
+28.02.2026 07:55 - Ala: Już jestem ! 5 minut i będę. Korki jakieś nienormalne.
+28.02.2026 07:56 - Jan: W sobotę o 8 rano ? No dobrze że nie w tygodniu 😂
+28.02.2026 12:30 - Ala: No i jak ? 4 karpie ! Nieźle jak na 3 lata przerwy 😂🐟
+28.02.2026 12:32 - Jan: Mówiłem że wróci forma 😎 A tak serio - super było. Dawno się tak nie odstresowałem.
+28.02.2026 12:33 - Ala: No ! Musimy to powtórzyć. Może za 2 tygodnie, jak Marta już będzie w Azji.
+28.02.2026 12:34 - Jan: Wchodzę w to. Dasz znać.
+28.02.2026 12:35 - Ala: Jasne. Lecę, muszę jeszcze do marketu po żarcie dla kota.
+28.02.2026 12:36 - Jan: 👋
+05.03.2026 20:15 - Ala: No i stało się ... Marta poleciała ✈️
+05.03.2026 20:16 - Ala: Pustka w domu. Kot tęskni.
+05.03.2026 20:18 - Jan: Współczuję stary. Na ile leci ?
+05.03.2026 20:18 - Ala: 3 tygodnie. Wraca 26 marca.
+05.03.2026 20:20 - Jan: Dasz radę. A jak tam transport ? Dogadałeś się z Tomkiem ?
+05.03.2026 20:21 - Ala: Tak, wszystko załatwione. Twój znajomy jest mega profesjonalny. Marta mówi że sprzęt już na miejscu czeka.
+05.03.2026 20:22 - Jan: Super, cieszę się że pomogło 👍
+05.03.2026 20:22 - Ala: No i jeszcze jedno ... skoro Marta wyjechała ... piwo w piątek ? 😇🍺
+05.03.2026 20:24 - Jan: Haha, wiedziałem że o to zapytasz 😂 Piątek pasuje. 19:30 ?
+05.03.2026 20:25 - Ala: Stara Zajezdnia ?
+05.03.2026 20:26 - Jan: A gdzieżby indziej 🍻
+07.03.2026 19:31 - Ala: Już jestem, gdzie siedzisz ?
+07.03.2026 19:32 - Jan: Stolik przy oknie, po prawej 👋
+07.03.2026 19:33 - Ala: Widzę. Idę.
+Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
+08.03.2026 09:15 - Ala: Głowa boli ... ale warto było 😅
+08.03.2026 09:20 - Jan: U mnie to samo. Za stare toto na takie akcje 😂
+08.03.2026 09:21 - Ala: Mów za siebie ! Ja się trzymam 💪 ... chociaż kawa dzisiaj to moje paliwo.
+08.03.2026 09:22 - Jan: Trzymaj się stary. Daj znać jakby co 🍺
+08.03.2026 09:23 - Ala: 👋
+10.03.2026 15:30 - Ala: Słuchaj, mam takie pytanie techniczne. Ten dostawca co się awanturował, teraz przysłał mi jakieś dziwne faktury.
+10.03.2026 15:30 - Ala: Mógłbyś rzucić okiem ? Nie chce mi się z nim znowu użerać ...
+10.03.2026 15:45 - Jan: Jasne, podeślij.
+10.03.2026 15:48 - Ala: Wysłane na maila.
+10.03.2026 16:10 - Jan: Okej, spojrzałem. Wyglądają ok. Ale sprawdź pozycję 7 - tam jest stawka z grudnia a powinna być ze stycznia. Różnica 200 zł.
+10.03.2026 16:12 - Ala: Kurczę, dobrze że sprawdziłeś ! Nie zauważyłem. Poproszę go o korektę.
+10.03.2026 16:13 - Jan: Zawsze do usług 😎
+10.03.2026 16:14 - Ala: Dzięki stary. Jesteś niezastąpiony 🤝
