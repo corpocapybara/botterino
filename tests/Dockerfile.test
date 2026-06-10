@@ -1,0 +1,27 @@
+# Test environment for whatapp-bot install script
+# Uses PowerShell Core so BOM-less UTF-8 works fine
+
+FROM mcr.microsoft.com/powershell:lts-alpine-3.20
+
+RUN apk add --no-cache python3 py3-pip nodejs npm
+
+WORKDIR /app
+
+COPY . .
+
+# Test 1: run install.ps1 in CI mode
+RUN pwsh -NoProfile -Command "Set-Location /app; Write-Host '=== Test 1: install.ps1 (CI mode) ===' -ForegroundColor Cyan; .\install.ps1 -CI; if (\$LASTEXITCODE -ne 0) { Write-Host 'FAILED' -ForegroundColor Red; exit 1 }; Write-Host '  OK' -ForegroundColor Green"
+
+# Test 2: verify installed packages
+RUN pwsh -NoProfile -Command "Set-Location /app; Write-Host '=== Test 2: Python scripts import ===' -ForegroundColor Cyan; python3 -c 'import sys; sys.path.insert(0,\".\"); from parse_chat import parse_whatsapp_export, build_dataset; print(\"  parse_chat OK\")'; python3 -c 'import sys; sys.path.insert(0,\".\"); from test_bot import export_html, print_conversation; print(\"  test_bot OK\")'; python3 -c 'from transformers import AutoModel, AutoTokenizer; print(\"  transformers OK\")'"
+
+# Test 3: parse on sample
+RUN pwsh -NoProfile -Command "Set-Location /app; Write-Host '=== Test 3: parse on sample ===' -ForegroundColor Cyan; python3 -c \"import sys; sys.path.insert(0,'.'); from parse_chat import parse_whatsapp_export, build_dataset; msgs = parse_whatsapp_export('tests/sample_chat.txt'); print(f'  Parsed {len(msgs)} messages'); assert len(msgs) == 44; ds = build_dataset(msgs, 'Jan', context_window=4); print(f'  Dataset: {len(ds)} examples'); assert len(ds) > 0; print('  OK')\""
+
+# Test 4: HTML export
+RUN pwsh -NoProfile -Command "Set-Location /app; Write-Host '=== Test 4: HTML export ===' -ForegroundColor Cyan; python3 -c \"import sys; sys.path.insert(0,'.'); from test_bot import export_html; log = [{'index':0,'timestamp':'','interlocutor_message':'test','bot_reply':'ok','alarm':True}]; export_html(log, 'A', 'B', '/tmp/test_out.html'); html = open('/tmp/test_out.html').read(); assert 'ALARM' in html; assert 'test' in html; print('  OK')\""
+
+# Test 5: check files created by install.ps1
+RUN pwsh -NoProfile -Command "\$ok = \$true; if (!(Test-Path /app/exports)) { Write-Host '  MISSING: exports/'; \$ok = \$false }; if (!(Test-Path /app/models)) { Write-Host '  MISSING: models/'; \$ok = \$false }; if (!(Test-Path /app/reports)) { Write-Host '  MISSING: reports/'; \$ok = \$false }; if (!(Test-Path /app/config.json)) { Write-Host '  MISSING: config.json'; \$ok = \$false }; if (!(Test-Path /app/node_modules)) { Write-Host '  MISSING: node_modules/'; \$ok = \$false }; if (!(Test-Path /app/requirements.txt)) { Write-Host '  MISSING: requirements.txt'; \$ok = \$false }; if (\$ok) { Write-Host '  All artifacts OK' -ForegroundColor Green } else { exit 1 }"
+
+RUN pwsh -NoProfile -Command "Write-Host '=== All tests passed ===' -ForegroundColor Green"

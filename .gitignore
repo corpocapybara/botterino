@@ -1,0 +1,14 @@
+exports/
+models/
+reports/
+dataset.jsonl
+lora-checkpoints/
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+*.session
+config.json
+.pytest_cache/
+__pycache__/
+*.pyc
+unsloth_compiled_cache/
