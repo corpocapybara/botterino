@@ -1,0 +1,10 @@
+1. FIX:
+pip :   WARNING: The script isympy.exe is installed in 'C:\Users\krzys\AppData\Roaming\Python\Python312\Scripts' which
+is not on PATH.
+At C:\dev\botterino\install.ps1:96 char:9
++         pip install torch torchvision torchaudio --index-url https:// ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  WARNING: The ...is not on PATH.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+2. 
