@@ -107,7 +107,7 @@ $htmlFile = "test-$Model.html"
 $turnsArg = if ($Turns -gt 0) { "--turns $Turns" } else { "" }
 $realArg = if ($Realtime) { "--real-time --max-delay $MaxDelay --burst-gap $BurstGap" } else { "" }
 
-python test_bot.py $ChatFile `
+python src/test_bot.py $ChatFile `
     --persona $personaName `
     --interlocutor $interlocutorName `
     --model $Model `

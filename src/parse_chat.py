@@ -4,6 +4,8 @@ import argparse
 from pathlib import Path
 from datetime import datetime
 
+from settings_loader import get_settings
+
 
 LINE_RE = re.compile(
     r"^(\d{1,2}\.\d{1,2}\.\d{4}),?\s*(\d{1,2}:\d{2}(?::\d{2})?)\s*-\s*(.+?):\s(.+)$"
@@ -29,6 +31,8 @@ SKIP_PREFIXES = [
 
 
 def parse_whatsapp_export(filepath: str) -> list[dict]:
+    import logging
+    _log = logging.getLogger(__name__)
     raw = Path(filepath).read_text(encoding="utf-8")
     messages = []
     current = None
@@ -56,6 +60,7 @@ def parse_whatsapp_export(filepath: str) -> list[dict]:
                         f"{date_str} {time_str}", "%d.%m.%Y %H:%M:%S"
                     )
                 except ValueError:
+                    _log.warning("Nie rozpoznano formatu daty: %s %s, uzywam datetime.now()", date_str, time_str)
                     ts = datetime.now()
             current = {
                 "timestamp": ts.isoformat(),
@@ -107,6 +112,8 @@ def build_dataset(
 
 
 def main():
+    s = get_settings()
+    t = s["training"]
     parser = argparse.ArgumentParser(
         description="Parse WhatsApp export and prepare LoRA dataset"
     )
@@ -119,13 +126,13 @@ def main():
     parser.add_argument(
         "--context",
         type=int,
-        default=8,
-        help="Number of previous messages to use as context (default: 8)",
+        default=t["context_window"],
+        help=f"Number of previous messages as context (default: {t['context_window']})",
     )
     parser.add_argument(
         "--output",
-        default="dataset.jsonl",
-        help="Output JSONL file (default: dataset.jsonl)",
+        default=s["paths"]["dataset_file"],
+        help=f"Output JSONL file (default: {s['paths']['dataset_file']})",
     )
     parser.add_argument(
         "--stats",

@@ -22,8 +22,14 @@ if (Get-Command docker -ErrorAction SilentlyContinue) {
     Write-Host "  [-] Docker not available, skipping"
 }
 
-# --- 2. test: Python unit tests ---
-Step "Test 2: Python unit tests"
+# --- 2. test: Python syntax & settings_loader ---
+Step "Test 2: Python syntax & settings_loader"
+Set-Location $Root
+python -c "import sys; sys.path.insert(0,'src'); from settings_loader import get_settings, get_config; s=get_settings(); c=get_config(); print(f'settings: {len(s)} sections, config: {len(c)} keys')" 2>&1
+if ($LASTEXITCODE -eq 0) { Ok "settings_loader OK" } else { Fail "settings_loader FAILED"; $allOk = $false }
+
+# --- 3. test: Python unit tests ---
+Step "Test 3: Python unit tests"
 Set-Location $Root
 python -m pytest tests/ -v --tb=short 2>&1
 if ($LASTEXITCODE -eq 0) { Ok "pytest OK" } else { Fail "pytest FAILED"; $allOk = $false }

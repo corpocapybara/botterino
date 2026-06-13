@@ -157,7 +157,7 @@ foreach ($d in @("exports", "models", "reports")) {
     if (!(Test-Path $d)) { New-Item -ItemType Directory -Path $d | Out-Null; Ok "utworzono $d/" }
 }
 
-# --- config ---
+# --- config.json ---
 if (!(Test-Path config.json)) {
     Step "Tworze domyslny config.json"
     $h = @{
@@ -167,14 +167,76 @@ if (!(Test-Path config.json)) {
         target_contact = ""
         persona_name   = ""
         history_size   = 20
+        cache_size     = 100
         ntfy_topic     = ""
         temperature    = 0.7
         server_url     = "http://localhost:8000"
         max_new_tokens = 64
         max_seq_length = 1024
+        inactivity_timeout_minutes = 15
     }
     $h | ConvertTo-Json | Set-Content config.json -Encoding UTF8
     Ok "config.json utworzony - edytuj go pozniej"
+}
+
+# --- settings.json ---
+if (!(Test-Path settings.json)) {
+    Step "Tworze domyslne settings.json"
+    $settings = @{
+        _schema_version = 2
+        general = @{
+            server_url = "http://localhost:8000"
+            inactivity_timeout_minutes = 15
+        }
+        paths = @{
+            exports_dir = "exports"
+            models_dir = "models"
+            reports_dir = "reports"
+            dataset_file = "dataset.jsonl"
+            lora_checkpoints_dir = "lora-checkpoints"
+        }
+        training = @{
+            base_model = "unsloth/Qwen2.5-7B-Instruct-bnb-4bit"
+            alternative_base_model = "unsloth/mistral-nemo-instruct-2407-bnb-4bit"
+            epochs = 3
+            learning_rate = 0.0002
+            rank = 8
+            batch_size = 2
+            gradient_accumulation_steps = 4
+            warmup_steps = 10
+            eval_steps = 50
+            eval_split = 0.05
+            context_window = 8
+            min_context = 3
+            response_template = "<|im_start|>assistant\n"
+            lora_dropout = 0
+            use_rslora = $false
+            optimizer = "adamw_8bit"
+            seed = 42
+        }
+        inference = @{
+            temperature = 0.7
+            max_new_tokens = 64
+            max_seq_length = 1024
+            top_p = 0.9
+            use_unsloth = $false
+            attn_implementation = "sdpa"
+            load_in_4bit = $true
+            inactivity_timeout_minutes = 15
+            track_timing = $false
+        }
+        whatsapp = @{
+            target_contact = ""
+            persona_name = ""
+            history_size = 20
+            cache_size = 100
+        }
+        alerts = @{
+            ntfy_topic = ""
+        }
+    }
+    $settings | ConvertTo-Json -Depth 10 | Set-Content settings.json -Encoding UTF8
+    Ok "settings.json utworzony - edytuj go aby zmienic domyslne parametry"
 }
 
 Write-Host "`n==============================`n  Instalacja gotowa!" -ForegroundColor Green

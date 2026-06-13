@@ -102,7 +102,7 @@ $root = $ScriptDir
 $serverJob = Start-Job -ScriptBlock {
     param($dir)
     Set-Location $dir
-    python server.py
+    python src/server.py
 } -ArgumentList $root
 
 Write-Host "  [*] Serwer LLM uruchomiony (PID: $($serverJob.Id))" -ForegroundColor Yellow

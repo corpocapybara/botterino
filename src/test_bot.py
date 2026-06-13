@@ -4,6 +4,7 @@ import requests
 import time
 from pathlib import Path
 from datetime import datetime
+from settings_loader import get_settings
 from parse_chat import parse_whatsapp_export
 
 
@@ -52,7 +53,7 @@ class BotBackend:
             import asyncio
             async def _gen():
                 await self._mgr.ensure_loaded()
-                return self._mgr.generate(messages)
+                return await self._mgr.generate(messages)
             return asyncio.run(_gen())
         if self.model:
             return _ollama_chat(messages, self.model, self.temperature)
@@ -327,6 +328,8 @@ def export_html(log: list[dict], interlocutor: str, persona: str, output: str,
 
 
 def main():
+    s = get_settings()
+    inf = s["inference"]
     parser = argparse.ArgumentParser(
         description="Test bota na historii rozmowy WhatsApp"
     )
@@ -337,7 +340,7 @@ def main():
         "--model", default=None, help="Model w Ollamie (np. my-bot)"
     )
     parser.add_argument(
-        "--local-model-path", default=None, help="Ścieżka do wytrenowanego modelu (z lora/ i base_model.txt)"
+        "--local-model-path", default=None, help="Ścieżka do modelu (z lora/ i base_model.txt)"
     )
     parser.add_argument(
         "--start", type=int, default=0, help="Od której wiadomości zacząć (0 = początek)"
@@ -349,7 +352,7 @@ def main():
         "--context", type=int, default=10, help="Liczba poprzednich wiadomości w kontekście"
     )
     parser.add_argument(
-        "--temperature", type=float, default=0.7, help="Temperatura modelu"
+        "--temperature", type=float, default=inf["temperature"], help=f"Temperatura modelu (domyślnie: {inf['temperature']})"
     )
     parser.add_argument(
         "--html", default=None, help="Zapisz też jako HTML (podaj ścieżkę)"
@@ -360,7 +363,7 @@ def main():
     )
     parser.add_argument(
         "--max-delay", type=int, default=300,
-        help="Maksymalne opóźnienie między wiadomościami w sekundach (dom. 300 = 5 min)"
+        help="Maksymalne opóźnienie między wiadomościami (dom. 300 = 5 min)"
     )
     parser.add_argument(
         "--burst-gap", type=int, default=120,

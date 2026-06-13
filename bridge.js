@@ -23,6 +23,7 @@ let replyingTo = null; // last received msg object for replying
 
 const stallTimers = new Map(); // convId -> timeout
 const stallContext = new Map(); // convId -> context for generating stalls
+const loadingHistory = new Set(); // convId -> currently fetching history
 
 async function sendStall(convId, chat) {
   if (!humanMode.has(convId)) return;
@@ -102,9 +103,11 @@ const COMMANDS = {
   "/bot": (args, convId) => {
     if (convId) {
       humanMode.delete(convId);
+      stopStalling(convId);
       writeAbove(`[+] ${convId} → tryb AUTO`);
     } else {
       humanMode.clear();
+      for (const id of stallTimers.keys()) stopStalling(id);
       writeAbove("[+] WSZYSTKIE konwersacje → tryb AUTO");
     }
   },
@@ -145,12 +148,15 @@ function handleCommand(line, convId) {
 
 // --- server ---
 async function queryBot(chatId, messages, persona) {
+  const t0 = Date.now();
   try {
     const resp = await axios.post(
       `${SERVER_URL}/chat`,
       { conversation_id: chatId, messages, persona: persona || "" },
       { timeout: 60000 }
     );
+    const elapsed = ((Date.now() - t0) / 1000).toFixed(2);
+    writeAbove(`  [TIMING] server=${elapsed}s alarm=${resp.data.alarm}`);
     return resp.data;
   } catch (err) {
     writeAbove(`[!] Server error: ${err.message}`);
@@ -160,7 +166,6 @@ async function queryBot(chatId, messages, persona) {
 
 // --- prompt user for response ---
 function promptHuman(convId) {
-  stopStalling(convId);
   currentConv = convId;
   humanMode.add(convId);
   const cache = getCache(convId);
@@ -231,10 +236,10 @@ async function onMessage(msg) {
   const cache = getCache(convId);
 
   // cold start for this conversation → fetch recent history from WhatsApp
-  if (cache.length === 0) {
+  if (cache.length === 0 && !loadingHistory.has(convId)) {
+    loadingHistory.add(convId);
     try {
       const history = await chat.fetchMessages({ limit: HISTORY_SIZE });
-      // fetchMessages returns newest first; reverse to get chronological order
       for (const m of history.reverse()) {
         if (m.fromMe) {
           cache.push({ author: PERSONA_NAME || "Bot", text: m.body });
@@ -247,7 +252,12 @@ async function onMessage(msg) {
       writeAbove(`[+] Wczytano ${history.length} ostatnich wiadomości dla ${convId}`);
     } catch (err) {
       writeAbove(`[!] Nie udało się wczytać historii: ${err.message}`);
+    } finally {
+      loadingHistory.delete(convId);
     }
+  } else if (cache.length === 0 && loadingHistory.has(convId)) {
+    // another message arrived while history was being fetched; wait briefly then proceed
+    await new Promise((r) => setTimeout(r, 2000));
   }
 
   cache.push({ author: contactName, text: msg.body });
@@ -263,8 +273,11 @@ async function onMessage(msg) {
   }
 
   // auto mode → query bot
+  const t_recv = Date.now();
   const result = await queryBot(convId, cache, PERSONA_NAME);
   if (!result) return;
+  const t_reply = Date.now();
+  const serverTime = ((t_reply - t_recv) / 1000).toFixed(2);
 
   if (result.alarm) {
     writeAbove(`[ALARM] ${result.analysis || "bot wymaga interwencji"}`);
@@ -278,6 +291,10 @@ async function onMessage(msg) {
 
   try {
     await msg.reply(result.reply);
+    const t_sent = Date.now();
+    const sentTime = ((t_sent - t_reply) / 1000).toFixed(2);
+    const totalTime = ((t_sent - t_recv) / 1000).toFixed(2);
+    writeAbove(`  [TIMING] bridge_recv_to_reply=${serverTime}s reply_to_sent=${sentTime}s total=${totalTime}s`);
     cache.push({ author: PERSONA_NAME || "Bot", text: result.reply });
     while (cache.length > CACHE_SIZE) cache.shift();
   } catch (err) {

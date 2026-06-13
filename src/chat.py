@@ -7,6 +7,8 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
+from settings_loader import get_settings
+
 logging.basicConfig(level=logging.WARNING, format="%(asctime)s [%(levelname)s] %(message)s")
 
 SYSTEM_PROMPT = (
@@ -23,11 +25,15 @@ SYSTEM_PROMPT = (
 
 
 def main():
+    s = get_settings()
+    inf = s["inference"]
+    paths = s["paths"]
+
     parser = argparse.ArgumentParser(description="Interaktywny czat z botem (console)")
-    parser.add_argument("--model-path", default=None, help="Sciezka do wytrenowanego modelu (z lora/ i base_model.txt)")
+    parser.add_argument("--model-path", default=None, help="Sciezka do modelu (z lora/ i base_model.txt)")
     parser.add_argument("--persona", default="Ja", help="Imie persony (domyslnie: Ja)")
     parser.add_argument("--interlocutor", default="Ty", help="Imie rozmowcy (domyslnie: Ty)")
-    parser.add_argument("--temperature", type=float, default=0.7, help="Temperatura (domyslnie: 0.7)")
+    parser.add_argument("--temperature", type=float, default=inf["temperature"], help=f"Temperatura (domyslnie: {inf['temperature']})")
     args = parser.parse_args()
 
     import asyncio
@@ -35,10 +41,11 @@ def main():
     from model_manager import BotModelManager
 
     model_path = args.model_path
+    models_dir = Path(paths["models_dir"])
     if not model_path:
-        candidates = sorted(Path("models").iterdir()) if Path("models").is_dir() else []
+        candidates = sorted(models_dir.iterdir()) if models_dir.is_dir() else []
         if not candidates:
-            print("[!] Brak modeli w models/. Podaj --model-path")
+            print(f"[!] Brak modeli w {models_dir}/. Podaj --model-path")
             sys.exit(1)
         print("Dostepne modele:")
         for i, p in enumerate(candidates):
@@ -112,13 +119,13 @@ def main():
 
             messages = [{"role": "system", "content": sys_prompt}] + few_shot + history + [{"role": "user", "content": msg}]
 
-            reply = mgr.generate(messages)
+            reply = await mgr.generate(messages)
             print(f"\n{reply}\n")
 
             history.append({"role": "user", "content": msg})
             history.append({"role": "assistant", "content": reply})
 
-        mgr.unload()
+        await mgr.stop()
         print("[*] Koniec.")
 
     asyncio.run(run())

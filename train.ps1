@@ -56,7 +56,7 @@ if (!(Test-Path $ChatFile)) { Write-Host "[!] Plik nie istnieje: $ChatFile" -For
 Step "Parsowanie czatu"
 
 $parseTmp = "$env:TEMP\_parse_test.jsonl"
-$parseOut = python parse_chat.py $ChatFile --persona "___dummy___" --output $parseTmp --stats 2>&1
+$parseOut = python src/parse_chat.py $ChatFile --persona "___dummy___" --output $parseTmp --stats 2>&1
 if ($LASTEXITCODE -ne 0) { Write-Host $parseOut; exit 1 }
 
 # extract author list from parse output
@@ -113,16 +113,27 @@ Write-Host "`n  Model: $modelName" -ForegroundColor Green
 
 # --- 4. generuj dataset ---
 Step "Generowanie datasetu"
-python parse_chat.py $ChatFile --persona $Persona --output dataset.jsonl --stats
+python src/parse_chat.py $ChatFile --persona $Persona --output dataset.jsonl --stats
 if ($LASTEXITCODE -ne 0) { exit 1 }
 
 # --- 5. wybierz model bazowy ---
 Step "Wybor modelu bazowego"
-Write-Host "  1) unsloth/mistral-nemo-instruct-2407-bnb-4bit (12B, ~7GB VRAM)"
-Write-Host "  2) unsloth/Qwen2.5-7B-Instruct-bnb-4bit (7B, ~4.5GB VRAM, zalecany dla 8GB GPU)"
+
+# Read defaults from settings.json
+$settingsFile = "settings.json"
+$defaultBase = "unsloth/Qwen2.5-7B-Instruct-bnb-4bit"
+$altBase = "unsloth/mistral-nemo-instruct-2407-bnb-4bit"
+if (Test-Path $settingsFile) {
+    $settings = Get-Content $settingsFile -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ($settings.training.base_model) { $defaultBase = $settings.training.base_model }
+    if ($settings.training.alternative_base_model) { $altBase = $settings.training.alternative_base_model }
+}
+
+Write-Host "  1) $altBase (12B, ~7GB VRAM)"
+Write-Host "  2) $defaultBase (7B, ~4.5GB VRAM, zalecany dla 8GB GPU)"
 $baseChoice = Read-Host "Wybor [1/2] (domyslnie 2)"
-$baseModel = "unsloth/Qwen2.5-7B-Instruct-bnb-4bit"
-if ($baseChoice -eq "1") { $baseModel = "unsloth/mistral-nemo-instruct-2407-bnb-4bit" }
+$baseModel = $defaultBase
+if ($baseChoice -eq "1") { $baseModel = $altBase }
 
 # --- 6. zainstaluj zależności treningowe ---
 Step "Sprawdzanie zależności treningowych"
@@ -153,7 +164,19 @@ python -c "import torch; print(f'torch {torch.__version__} CUDA:{torch.cuda.is_a
 
 # --- 7. fine-tuning ---
 Step "Fine-tuning LoRA - to zajmie 30-60 min"
-python train_lora.py --dataset dataset.jsonl --persona $Persona --interlocutor $Interlocutor --model-name $modelName --model $baseModel
+
+# Read training params from settings.json
+$epochs = 3
+$lr = 0.0002
+$batch = 2
+if (Test-Path $settingsFile) {
+    $settings = Get-Content $settingsFile -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ($settings.training.epochs) { $epochs = $settings.training.epochs }
+    if ($settings.training.learning_rate) { $lr = $settings.training.learning_rate }
+    if ($settings.training.batch_size) { $batch = $settings.training.batch_size }
+}
+
+python src/train_lora.py --dataset dataset.jsonl --persona $Persona --interlocutor $Interlocutor --model-name $modelName --model $baseModel --epochs $epochs --lr $lr --batch-size $batch
 
 if ($LASTEXITCODE -ne 0) { Write-Host "[!] Fine-tuning nieudany" -ForegroundColor Red; exit 1 }
 
