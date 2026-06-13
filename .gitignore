@@ -7,8 +7,7 @@ node_modules/
 .wwebjs_auth/
 .wwebjs_cache/
 *.session
-config.json
-settings.json
+# config.json and settings.json are tracked in repo
 .pytest_cache/
 __pycache__/
 *.pyc

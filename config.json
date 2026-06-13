@@ -1,0 +1,16 @@
+{
+  "_comment": "=== RUNTIME config (overrides settings.json at runtime) ===",
+  "ollama_url": "http://localhost:11434/api/chat",
+  "ollama_model": "",
+  "model_path": "",
+  "temperature": 0.7,
+  "max_new_tokens": 64,
+  "max_seq_length": 1024,
+  "target_contact": "",
+  "persona_name": "",
+  "history_size": 20,
+  "cache_size": 100,
+  "ntfy_topic": "",
+  "server_url": "http://localhost:8000",
+  "inactivity_timeout_minutes": 15
+}
