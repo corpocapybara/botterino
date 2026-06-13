@@ -1,4 +1,4 @@
-# whatapp-bot
+# botterino
 
 WhatsApp bot z lokalnym LLM (HF Transformers + LoRA), alarmami (ntfy.sh / Windows Toast)
 i raportami konwersacji.
@@ -6,7 +6,7 @@ i raportami konwersacji.
 ## Szybki start
 
 ```powershell
-.\install.ps1                              # zależności (pip, npm) + tworzy config.json i settings.json
+.\install.ps1                              # zależności (pip, npm) + tworzy config.json i settings.json (obecnie tylko lokalnie, poza repo)
 # wrzuć export WhatsApp do exports/chat.txt
 .\train.ps1                                # wytrenuj model (ustawienia w settings.json)
 .\test-bot.ps1                             # przetestuj zanim wdrożysz
@@ -85,7 +85,7 @@ Dwie ścieżki inferencji:
 ## Struktura projektu
 
 ```
-whatapp-bot/
+botterino/
 ├── src/                   # ← cały kod Python
 │   ├── settings_loader.py współdzielony moduł ładowania konfiguracji
 │   ├── model_manager.py   BotModelManager — dwie ścieżki inferencji
@@ -95,8 +95,6 @@ whatapp-bot/
 │   ├── chat.py            interaktywny czat konsolowy
 │   └── test_bot.py        symulacja odpowiedzi + export HTML
 ├── bridge.js              WhatsApp bridge (Node)
-├── settings.json          domyślne parametry (trening, inferencja, ścieżki)
-├── config.json            konfiguracja uruchomieniowa (nadpisuje settings.json)
 ├── install.ps1 ★          instalacja zależności
 ├── train.ps1 ★            trenowanie modelu (interaktywny)
 ├── test-bot.ps1 ★         testowanie modelu
@@ -106,6 +104,8 @@ whatapp-bot/
 ├── reports/               ← raporty konwersacji (.txt)
 └── tests/                 testy jednostkowe + sample_chat.txt
 ```
+
+`settings.json` i `config.json` **nie istnieją w repo** — są w `.gitignore` i tworzone przez `install.ps1`. `settings.json` zawiera domyślne parametry projektu; `config.json` nadpisuje je dla konkretnego uruchomienia.
 
 (★ = entrypoint — wszystkie operacje przez skrypty PowerShell)
 
